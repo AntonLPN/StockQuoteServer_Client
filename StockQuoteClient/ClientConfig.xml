@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ClientConfiguration>
+    <MulticastAddress>239.0.0.222</MulticastAddress>
+	<Port>5000</Port>	
+</ClientConfiguration>

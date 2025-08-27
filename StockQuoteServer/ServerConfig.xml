@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ServerConfig>
+	<MulticastGroup>239.0.0.222</MulticastGroup>
+	<Port>5000</Port>
+	<MinValue>1</MinValue>
+	<MaxValue>1000</MaxValue>
+	<!--Использовать для DEBUG-->
+	<DropFrequency>0</DropFrequency> <!--Имитация потери котировок (0 - не терять)-->
+	<SendDelayMs>0</SendDelayMs><!--Задержка между отправкой котировок (0 - не задерживать)-->
+	<!--Использовать для DEBUG-->
+</ServerConfig>
